@@ -276,6 +276,7 @@ Electronic, Optical, and Magnetic Properties of Materials
 - [Technoblogy](http://www.technoblogy.com/) - Arduino and AVR projects
 - [Tindle](https://www.tindie.com/) - Buy awesome things directly from makers.
 - [Williamson Labs](http://www.williamson-labs.com/) - Electronics Made Easy.
+- [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models.
 
 # ELECTRONICS ROBOTICS :
 
